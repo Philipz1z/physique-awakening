@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "sets": [
+    {"id": "example-set-01", "date": "2026-01-05", "exercise": "哑铃卧推", "equipment": "平板凳A", "type": "warmup", "reps": 10, "load_kg": 8, "load_basis": "per_hand"},
+    {"id": "example-set-02", "date": "2026-01-05", "exercise": "哑铃卧推", "equipment": "平板凳A", "type": "work", "reps": 10, "load_kg": 14, "load_basis": "per_hand", "rir": 2, "quality": "standard", "discomfort": false},
+    {"id": "example-set-03", "date": "2026-01-08", "exercise": "哑铃卧推", "equipment": "平板凳A", "type": "work", "reps": 10, "load_kg": 15, "load_basis": "per_hand", "rir": 2, "quality": "standard", "discomfort": false}
+  ],
+  "meals": [
+    {"id": "example-meal-01", "date": "2026-01-05", "meal": "午餐", "food": "鸡肉饭一份", "kcal": 570, "protein": 28, "source": "estimated"}
+  ],
+  "days": [
+    {"date": "2026-01-05", "training": "completed", "nutrition_complete": false, "sleep_hours": 7.5},
+    {"date": "2026-01-07", "training": "rest"},
+    {"date": "2026-01-08", "training": "partial"},
+    {"date": "2026-01-10", "training": "planned"}
+  ]
+}
